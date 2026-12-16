@@ -12,3 +12,5 @@ features:
 siblings:
   - keyball61_left
   - keyball61_right
+  - keyball61_nv_left
+  - keyball61_nv_right

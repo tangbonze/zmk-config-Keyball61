@@ -1,8 +1,21 @@
 include:
+  # OLED builds
   - board: nice_nano_v2
     shield: keyball61_left
+    artifact-name: keyball61_left-oled-nice_nano_v2-zmk
   - board: nice_nano_v2
     shield: keyball61_right
     snippet: studio-rpc-usb-uart
+    artifact-name: keyball61_right-oled-nice_nano_v2-zmk
+
+  # nice!view builds
+  - board: nice_nano_v2
+    shield: keyball61_left nice_view_adapter nice_view keyball61_nv_left
+    artifact-name: keyball61_left-niceview-nice_nano_v2-zmk
+  - board: nice_nano_v2
+    shield: keyball61_right nice_view_adapter nice_view keyball61_nv_right
+    snippet: studio-rpc-usb-uart
+    artifact-name: keyball61_right-niceview-nice_nano_v2-zmk
+
   - board: nice_nano_v2
     shield: settings_reset

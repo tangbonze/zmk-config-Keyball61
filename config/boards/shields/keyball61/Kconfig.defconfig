@@ -15,7 +15,7 @@ config ZMK_SPLIT
 	
 endif
 
-if ZMK_DISPLAY
+if ZMK_DISPLAY && !SHIELD_NICE_VIEW
 
 config I2C
     default y
@@ -29,7 +29,7 @@ endchoice
 
 endif
 
-if LVGL
+if LVGL && !SHIELD_NICE_VIEW
 
 config LV_Z_VDB_SIZE
     default 64

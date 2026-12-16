@@ -1,0 +1,4 @@
+/* Disable I2C OLED so SPI0 (nice!view on P0.20 SCK / P0.17 MOSI / P0.06 CS) has no address conflict */
+&i2c0 {
+    status = "disabled";
+};

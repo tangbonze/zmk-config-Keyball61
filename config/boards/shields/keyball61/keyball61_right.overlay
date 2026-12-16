@@ -63,7 +63,7 @@
         reg = <0>;
         spi-max-frequency = <2000000>;
         irq-gpios = <&gpio1 11 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>;
-        automouse-layer = <4>;
+        automouse-layer = <0>; /* managed by zmk-vial (CONFIG_FT_VIAL_TB_AUTOMOUSE_LAYER=4) */
 		scroll-layers = <5>;
 		snipe-layers = <6>;
     };
@@ -111,9 +111,16 @@
 };
 
 / {
+  input_processors {
+    ftv_tb_ip: ftv_tb_ip {
+      compatible = "zmk,input-processor-ft-vial";
+      #input-processor-cells = <0>;
+    };
+  };
+
   trackball_listener {
     compatible = "zmk,input-listener";
     device = <&trackball>;
-
+    input-processors = <&ftv_tb_ip>;
   };
 };

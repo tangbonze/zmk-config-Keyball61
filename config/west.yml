@@ -12,5 +12,8 @@ manifest:
     - name: zmk-pmw3610-driver
       remote: tangbonze
       revision: main
+    - name: zmk-vial
+      remote: tangbonze
+      revision: main
   self:
     path: config

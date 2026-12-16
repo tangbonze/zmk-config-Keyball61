@@ -3,3 +3,9 @@ config SHIELD_KEYBALL61_LEFT
 
 config SHIELD_KEYBALL61_RIGHT
     def_bool $(shields_list_contains,keyball61_right)
+
+config SHIELD_KEYBALL61_NV_LEFT
+    def_bool $(shields_list_contains,keyball61_nv_left)
+
+config SHIELD_KEYBALL61_NV_RIGHT
+    def_bool $(shields_list_contains,keyball61_nv_right)
